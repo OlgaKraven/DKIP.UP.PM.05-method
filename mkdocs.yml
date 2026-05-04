@@ -1,0 +1,41 @@
+site_name: Учебная практика ПМ.05 — Проектирование и разработка ИС
+
+use_directory_urls: false
+
+theme:
+  name: material
+  language: ru
+  features:
+    - content.code.copy
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+
+plugins:
+  - search
+
+nav:
+  - Главная: index.md
+  - Предметные области: subject_areas.md
+  - Теория:
+      - Этап 1. Анализ и проектирование ИС: theory/stage1.md
+      - Этап 2. База данных и модель предметной области: theory/stage2.md
+      - Этап 3. Авторизация, регистрация и CAPTCHA: theory/stage3.md
+      - Этап 4. Тестирование и документация: theory/stage4.md
+  - Практика:
+      - Этап 1. Техническое задание и прототип: practice/stage1.md
+      - Этап 2. База данных и слои приложения: practice/stage2.md
+      - Этап 3. Реализация WinForms/WPF приложения: practice/stage3.md
+      - Этап 4. Проверка и оформление: practice/stage4.md
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.details
+  - pymdownx.superfences
